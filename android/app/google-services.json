@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "283528819193",
+    "project_id": "gig-task-manager-b6203",
+    "storage_bucket": "gig-task-manager-b6203.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:283528819193:android:d0f577e1c2bf49ce1acd28",
+        "android_client_info": {
+          "package_name": "com.example.gig_task_manager"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAYt74LgyYeWEToH9ghT-_D8RpJYHc6kXY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
